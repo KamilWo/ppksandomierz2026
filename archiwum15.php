@@ -19,7 +19,244 @@ include 'head.php';
                     <!-- treść główna -->
                     <div class="col">
                         <h2 class="first-content-header">Archiwum wiadomości 2026 rok</h2>
-                        <h2>Okres 1.&nbsp;stycznia - 22.&nbsp;listopada 2026&nbsp;r.</h2>
+                        <h2>Okres 1.&nbsp;stycznia - 29.&nbsp;listopada 2026&nbsp;r.</h2>
+<div class="card">
+    <div class="card-header">
+        <h3>INTENCJE MSZY ŚWIĘTYCH<br>
+            23.11 – 29.11.2026&nbsp;r.
+        </h3>
+    </div>
+    <div class="col">
+<table class="aktualnosci_table" cellpadding="5" cellspacing="0">
+    <tbody>
+        <tr class="aktualnosci_day">
+            <td><b>PONIEDZIAŁEK, 23&nbsp;listopada</b></td>
+            <td><b>Poniedziałek 34&nbsp;tygodnia zwykłego</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
+1. + Katarzynę i&nbsp;Józefa Mączków<br>
+2. + Józefa Stanka
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Janinę Zięba<br>
+2. + Marka Grębowca<br>
+3. + Stanisławę Banasiewicz
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>WTOREK, 24&nbsp;listopada</b></td>
+            <td><b>Wspomnienie św.&nbsp;Andrzeja Dung-Lac
+            i&nbsp;towarzyszy, męczenników</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
+1. + Andrzeja Wosia<br>
+2. + Bogusławę Puzio
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Genowefę i&nbsp;Mieczysława Chałupczak<br>
+2. + Marię, Kazimierza Sochów, Marcelinę Bączkowską, zmarłych
+z&nbsp;rodziny Grządkowskich
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>ŚRODA, 25&nbsp;listopada</b></td>
+            <td><b>Wspomnienie św.&nbsp;Katarzyny Aleksandryjskiej,
+            dziewicy i&nbsp;męczennicy</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
++ Annę Gach
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Henrykę Masak<br>
+2. + Helenę Kosińską, Sabinę Swat<br>
+3. + Marię Stępień
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>CZWARTEK, 26&nbsp;listopada</b></td>
+            <td><b>Czwartek 34&nbsp;tygodnia zwykłego</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
+1. + Józefa Stanka<br>
+2. + Małgorzatę Juda
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Wiesława Gacha<br>
+2. + Stanisława Łukawskiego
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>PIĄTEK, 27&nbsp;listopada</b></td>
+            <td><b>Piątek 34&nbsp;tygodnia zwykłego</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
+1. + Marka Grębowca<br>
+2. + Marka Grębowca
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
+    łaski i&nbsp;opiekę NMP dla Jadwigi Dudek w&nbsp;70&nbsp;rocz.
+    urodzin<br>
+2. + Andrzeja Wosia
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>SOBOTA, 28&nbsp;listopada</b></td>
+            <td><b>Sobota 34&nbsp;tygodnia zwykłego</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.30</td>
+            <td>
+1. + Zdzisława, Teodozję, zmarłych z&nbsp;rodziny i&nbsp;dusze
+    w&nbsp;czyśćcu cierpiące<br>
+2. + Józefa Stanka
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Elżbietę Maciejczyk (8&nbsp;rocz. śm.)<br>
+2. + Mateusza Frańczaka<br>
+3. W&nbsp;intencji Parafian
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>NIEDZIELA, 29&nbsp;listopada</b></td>
+            <td><b>
+                <span style="color: red">I&nbsp;Niedziela Adwentu,
+                Rok&nbsp;B</span>
+            </b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">7.30</td>
+            <td>
++ Bogusława Stępińskiego (36&nbsp;rocz. śm.)
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">9.30</td>
+            <td>
++ Barbarę i&nbsp;Mieczysława Bryłów
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">11.15</td>
+            <td>
++ Marka Steca
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">12.30</td>
+            <td>
++ Elżbietę Stawską
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Dorotę Surmę (9&nbsp;rocz. śm.)<br>
+2. + Aleksandrę Kowalską
+            </td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+</div>
+<br>
+
+<div class="card">
+    <div class="card-header">
+        <h3>22.&nbsp;listopada 2026&nbsp;r.</h3>
+        <h3>Uroczystość Jezusa Chrystusa Króla Wszechświata</h3>
+    </div>
+    <div class="col">
+        <p>1. Dziś ostatnia niedziela roku liturgicznego.</p>
+        <p>2. W&nbsp;przyszłą niedzielę rozpoczynamy Adwent, okres szczególnego
+        oczekiwania na&nbsp;powtórne przyjście Chrystusa oraz przygotowania
+        do&nbsp;Świąt Bożego Narodzenia.</p>
+        <p>3. Mszę świętą roratnią przeżywać będziemy w&nbsp;Adwencie w&nbsp;dni
+        powszednie o&nbsp;godz.&nbsp;6.20. Natomiast Godzinki będziemy śpiewać
+        o&nbsp;godzinie 6.00.</p>
+        <p>4. Próba scholii w&nbsp;najbliższą sobotę o&nbsp;godz.&nbsp;9.00.</p>
+        <p>5. Po&nbsp;próbie scholii, w&nbsp;sobotę na&nbsp;godzinę 10.00,
+        zapraszamy dzieci do&nbsp;wspólnego przygotowania lampionów na&nbsp;roraty.
+        Zapewnimy materiały do&nbsp;przygotowania lampionów, natomiast dzieci
+        poprosimy o&nbsp;przyniesienie kredek lub flamastrów do&nbsp;pomalowania
+        lampionów. Zapraszamy scholę, ministrantów i&nbsp;każde dziecko, które
+        chciałoby przygotować lampion na&nbsp;roraty.</p>
+        <p>6. W&nbsp;najbliższy czwartek, <strong>26&nbsp;listopada</strong>,
+        zapraszamy kandydatów do&nbsp;bierzmowania z&nbsp;klasy
+        VII&nbsp;na&nbsp;spotkanie formacyjne. Początek o&nbsp;godz.&nbsp;16.30
+        w&nbsp;salce na&nbsp;plebanii.</p>
+        <p>7. W&nbsp;najbliższy wtorek, <strong>24&nbsp;listopada</strong>,
+        ks.&nbsp;Paweł Lasek zaprasza na&nbsp;kolejne spotkanie Akademii Biblijnej
+        w&nbsp;Sandomierzu. Tematem tego spotkania będzie: <strong>Pierwszy List
+        św.&nbsp;Piotra</strong>. Początek o&nbsp;godz.&nbsp;18.45, w&nbsp;auli
+        Wyższego Seminarium Duchownego. W&nbsp;spotkaniu będzie można
+        uczestniczyć także internetowo przez Facebooka na&nbsp;profilu WSD
+        Sandomierz.</p>
+        <p>8. W&nbsp;przyszłą sobotę, <strong>28&nbsp;listopada</strong>,
+        zapraszamy na&nbsp;kolejny Wieczór Uwielbienia. Początek
+        o&nbsp;godz.&nbsp;18.00.</p>
+        <p>9. Od&nbsp;przyszłej niedzieli będzie można nabyć wigilijne świece
+        Caritas, w&nbsp;cenie 12&nbsp;zł mała i&nbsp;25&nbsp;zł duża.
+        Na&nbsp;pierwszej Mszy adwentowej poświęcimy także opłatki, które
+        będzie można odebrać w&nbsp;zakrystii.</p>
+        <p>10. Mamy jeszcze wolne miejsca na&nbsp;pielgrzymkę do&nbsp;Wilna.
+        Serdecznie zapraszamy! Bliższe informacje o&nbsp;zapisach
+        u&nbsp;ks.&nbsp;Krystiana.</p>
+        <p>11. W&nbsp;minionym tygodniu swoją ziemską pielgrzymkę zakończyli
+        nasi Parafianie: Maria Stępień oraz Jakub Paciura. Polećmy ich Bożemu
+        miłosierdziu.</p>
+        <p>12. Dziękujemy za&nbsp;wszelkie duchowe i&nbsp;materialne wsparcie
+        naszej parafii. Wszystkim obchodzącym w&nbsp;tym tygodniu imieniny,
+        rocznice i&nbsp;jubileusze składamy serdeczne życzenia. Naszym
+        Parafianom i&nbsp;Gościom życzymy błogosławionej niedzieli.</p>
+        <p>
+            <span style="float: left;">Sandomierz, 22.&nbsp;listopada 2026&nbsp;r.</span>
+            <span style="float: right; text-align: right;">ks.&nbsp;proboszcz Rafał Kobiałka</span>
+        </p>
+    </div>
+</div>
+<br>
+
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>
