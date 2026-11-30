@@ -12,7 +12,7 @@
             <td><b>Uroczystość św.&nbsp;Andrzeja Apostoła</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 1. + Józefa Stanka<br>
 2. + Małgorzatę Juda
@@ -33,7 +33,7 @@
             <td><b>Wtorek 1&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 1. + Mariannę Ciźla<br>
 2. + Roberta Kaletę
@@ -54,7 +54,7 @@
             <td><b>Środa 1&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
     łaski i&nbsp;opiekę NMP dla Sylwii, i&nbsp;Bogusława
@@ -77,7 +77,7 @@ Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
             prezbitera</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 1. O&nbsp;nowe powołania i&nbsp;świętość kapłanów<br>
 2. + Jakuba Paciurę<br>
@@ -99,7 +99,7 @@ Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
             miesiąca</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 1. O&nbsp;łaskę dobrej śmierci<br>
 2. + Józefa Stanka
@@ -123,7 +123,7 @@ Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
             miesiąca</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.30</td>
+            <td class="center">6.20</td>
             <td>
 1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
     dzieci i&nbsp;chrześniaków<br>
