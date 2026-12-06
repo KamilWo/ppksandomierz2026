@@ -19,7 +19,284 @@ include 'head.php';
                     <!-- treść główna -->
                     <div class="col">
                         <h2 class="first-content-header">Archiwum wiadomości 2026 rok</h2>
-                        <h2>Okres 1.&nbsp;stycznia - 29.&nbsp;listopada 2026&nbsp;r.</h2>
+                        <h2>Okres 1.&nbsp;stycznia - 6.&nbsp;grudnia 2026&nbsp;r.</h2>
+<div class="card">
+    <div class="card-header">
+        <h3>INTENCJE MSZY ŚWIĘTYCH<br>
+            30.11 – 6.12.2026&nbsp;r.
+        </h3>
+    </div>
+    <div class="col">
+<table class="aktualnosci_table" cellpadding="5" cellspacing="0">
+    <tbody>
+        <tr class="aktualnosci_day">
+            <td><b>PONIEDZIAŁEK, 30&nbsp;listopada</b></td>
+            <td><b>Uroczystość św.&nbsp;Andrzeja Apostoła</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Józefa Stanka<br>
+2. + Małgorzatę Juda
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Andrzeja, Bogusława, Anielę Spadło<br>
+2. + Gustawa Kaniosa<br>
+3. + Jana Kucharczaka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>WTOREK, 1&nbsp;grudnia</b></td>
+            <td><b>Wtorek 1&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Mariannę Ciźla<br>
+2. + Roberta Kaletę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Marka Grębowca<br>
+2. + Genowefę Zimnicką<br>
+3. + Stanisławę Banasiewicz
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>ŚRODA, 2&nbsp;grudnia</b></td>
+            <td><b>Środa 1&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
+    łaski i&nbsp;opiekę NMP dla Sylwii, i&nbsp;Bogusława
+    w&nbsp;rocznicę ślubu
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Helenę Gajewską<br>
+3. + Marię Stępień
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>CZWARTEK, 3&nbsp;grudnia</b></td>
+            <td><b>Wspomnienie św.&nbsp;Franciszka Ksawerego,
+            prezbitera</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;nowe powołania i&nbsp;świętość kapłanów<br>
+2. + Jakuba Paciurę<br>
+3. W&nbsp;intencji Parafian
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Marka Ziębę (1&nbsp;rocz. śm.)<br>
+2. + Roberta Burka (1&nbsp;rocz. śm.)
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>PIĄTEK, 4&nbsp;grudnia</b></td>
+            <td><b>Piątek 1&nbsp;tygodnia adwentu, I&nbsp;piątek
+            miesiąca</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;łaskę dobrej śmierci<br>
+2. + Józefa Stanka
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
+    łaski i&nbsp;opiekę NMP dla ks.&nbsp;Krystiana z&nbsp;okazji
+    imienin<br>
+2. + Barbarę Marzec<br>
+3. + Bronisławę Sójka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>SOBOTA, 5&nbsp;grudnia</b></td>
+            <td><b>Sobota 1&nbsp;tygodnia adwentu, I&nbsp;sobota
+            miesiąca</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
+    dzieci i&nbsp;chrześniaków<br>
+2. + Małgorzatę Juda
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. Wynagradzająca za&nbsp;grzechy przeciw Niepokalanemu Sercu NMP<br>
+2. + Józefa Stanka<br>
+3. + Jana Kucharczaka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>NIEDZIELA, 6&nbsp;grudnia</b></td>
+            <td><b>
+                <span style="color: red">II&nbsp;Niedziela Adwentu,
+                Rok&nbsp;B</span>
+            </b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">7.30</td>
+            <td>
++ Mariannę i&nbsp;Tadeusza Łukawskich, zmarłych z&nbsp;rodziny
+    Łukawskich
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">9.30</td>
+            <td>
++ Mariannę Pliżgę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">11.15</td>
+            <td>
+O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
+    Koła Żywego Różańca (zelator Grażyna Andura)
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">12.30</td>
+            <td>
++ Mariannę Czajkę, zmarłych z&nbsp;rodzin Czajków i&nbsp;Gachów
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
+    Karola w&nbsp;18&nbsp;urodziny<br>
+2. + Aleksandrę Kowalską
+            </td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+</div>
+<br>
+
+<div class="card">
+    <div class="card-header">
+        <h3>29.&nbsp;listopada 2026&nbsp;r.</h3>
+        <h3>I&nbsp;niedziela Adwentu, Rok B</h3>
+    </div>
+    <div class="col">
+        <p>1. Rozpoczęliśmy Adwent. Od&nbsp;jutra w&nbsp;dni powszednie
+        o&nbsp;godzinie 6.00 śpiewać będziemy Godzinki ku&nbsp;czci
+        Niepokalanego Poczęcia NMP, a&nbsp;roratnią Mszę Świętą będziemy
+        rozpoczynali o&nbsp;godz.&nbsp;6.20. Serdecznie zapraszamy
+        na&nbsp;tę&nbsp;szczególną Mszę Świętą, ku&nbsp;czci NMP. Bardzo
+        zachęcamy, aby wszyscy przychodzący zabierali ze&nbsp;sobą lampiony.
+        Dzieci, które uczestniczyć będą w&nbsp;roratach zapraszamy, aby
+        gromadziły się przy kaplicy bocznej, aby z&nbsp;lampionami mogły brać
+        udział w&nbsp;uroczystej procesji wejścia.</p>
+        <p>2. W&nbsp;tym tygodniu wypadają pierwszy czwartek, piątek
+        i&nbsp;sobota miesiąca. W&nbsp;piątek spowiedź od&nbsp;godziny 17.00.
+        W&nbsp;sobotę różaniec wynagradzający o&nbsp;godz.&nbsp;17.15.
+        W&nbsp;niedzielę różaniec o&nbsp;godz.&nbsp;10.45 i&nbsp;po&nbsp;nim
+        zmiana tajemnic różańcowych.</p>
+        <p>3. W&nbsp;piątek nie będzie odwiedzin chorych w&nbsp;domach.
+        Odwiedziny i&nbsp;spowiedź przedświąteczną chorych planujemy
+        na&nbsp;21&nbsp;grudnia.</p>
+        <p>4. Spotkanie dla kandydatów do&nbsp;bierzmowania z&nbsp;klasy
+        8&nbsp;w&nbsp;najbliższy czwartek. Rozpoczęcie Mszą Świętą
+        o&nbsp;godz.&nbsp;18, a&nbsp;następnie katecheza w&nbsp;kościele.</p>
+        <p>5. Diecezjalny Duszpasterz Osób Żyjących w&nbsp;Związkach
+        Niesakramentalnych serdecznie zaprasza osoby żyjące w&nbsp;takich
+        związkach, a&nbsp;także osoby żyjące w&nbsp;separacji oraz osoby
+        rozwiedzione, które nie zawarły nowego związku, na&nbsp;Adwentowy
+        Dzień Skupienia. Spotkanie odbędzie się w&nbsp;sobotę, 12&nbsp;grudnia
+        2026 roku, o&nbsp;godz.&nbsp;9.30, w&nbsp;kościele pw.&nbsp;Chrystusa
+        Króla w&nbsp;Tarnobrzegu (al.&nbsp;Niepodległości 9).</p>
+        <p>6. Serdecznie zapraszamy wszystkie osoby, które doświadczyły straty
+        kogoś bliskiego, na&nbsp;Adwentowy Dzień Skupienia. Spotkanie odbędzie
+        się 5&nbsp;grudnia 2026&nbsp;r. (sobota), o&nbsp;godz.&nbsp;10.00
+        w&nbsp;parafii pw.&nbsp;św.&nbsp;Floriana w&nbsp;Stalowej Woli
+        (szczegóły na&nbsp;plakacie)</p>
+        <p>7. Serdecznie zapraszamy dzieci do&nbsp;udziału w&nbsp;naszym
+        parafialnym konkursie kolęd i&nbsp;pastorałek, który odbędzie się
+        3&nbsp;stycznia! Chcemy wspólnie przedłużyć radość Bożego Narodzenia,
+        pielęgnować piękną tradycję śpiewania kolęd i&nbsp;podzielić się
+        radością z&nbsp;narodzenia Pana Jezusa. Można wystąpić: solo –
+        samodzielnie, w&nbsp;duecie lub grupie, a&nbsp;nawet całymi rodzinami!
+        Zapisy u&nbsp;ks.&nbsp;Krystiana. Zachęcamy do&nbsp;udziału
+        i&nbsp;wspólnego kolędowania! Niech nasza parafia rozbrzmiewa pięknym
+        śpiewem!</p>
+        <p>8. W&nbsp;zakrystii można nabyć wigilijne świece Caritas,
+        w&nbsp;cenie 15&nbsp;zł mała i&nbsp;30&nbsp;zł duża. Także
+        w&nbsp;zakrystii można odebrać poświęcone opłatki.</p>
+        <p>9. Ponieważ Biuro Podróży oczekuje od&nbsp;nas jasnej odpowiedzi,
+        co&nbsp;pielgrzymki do&nbsp;Wilna, a&nbsp;mamy jeszcze sporo wolnych
+        miejsc, w&nbsp;związku z&nbsp;tym prosimy, aby jeśli ktoś jeszcze
+        myśli o&nbsp;tym wyjeździe, dziś lub jutro zgłosił się
+        do&nbsp;ks.&nbsp;Krystiana. Jeśli w&nbsp;najbliższych dniach liczba
+        chętnych nie zwiększy się przynajmniej o&nbsp;kilka osób, będziemy
+        musieli odwołać pielgrzymkę w&nbsp;zaproponowanej formie.</p>
+        <p>10. W&nbsp;imieniu Liturgicznej Służby Ołtarza z&nbsp;naszej
+        parafii serdecznie dziękujemy za&nbsp;złożone w&nbsp;ubiegłą niedzielę
+        ofiary do&nbsp;koszyczka. Zebraliśmy 9106,72&nbsp;zł. Cała kwota
+        będzie przeznaczona na&nbsp;działalność ministrantów.</p>
+        <p>11. W&nbsp;przyszłym tygodniu będziemy gościli wolontariuszy
+        z&nbsp;domu dziecka w&nbsp;Tarnopolu na&nbsp;Ukrainie, który będą
+        prowadzili zbiórkę na&nbsp;pomoc dzieciom osieroconym przez wojnę.</p>
+        <p>12. Serdecznie zachęcamy do&nbsp;codziennej adoracji Najświętszego
+        Sakramentu w&nbsp;czasie Adwentu, do&nbsp;dnia 19&nbsp;grudnia.
+        Zapraszamy do&nbsp;zapisów na&nbsp;konkretne godziny adoracji, tak,
+        żeby w&nbsp;tym szczególnie w&nbsp;tym czasie przygotowania
+        do&nbsp;Świąt Bożego Narodzenia, ktoś z&nbsp;nas czuwał przy
+        Chrystusie obecnym w&nbsp;Konsekrowanej Hostii. Na&nbsp;stoliku pod
+        chórem znajduje się lista na&nbsp;poszczególne dni i&nbsp;godziny
+        adoracji.</p>
+        <p>13. Obrazy z&nbsp;naszego kościoła znajdują się
+        w&nbsp;renowacji.</p>
+        <p>14. Od&nbsp;1&nbsp;stycznia zostanie zmieniona godzina Mszy Świętej
+        z&nbsp;11.15, na&nbsp;11.00.</p>
+        <p>15. Dziękujemy za&nbsp;wszelkie duchowe i&nbsp;materialne wsparcie
+        naszej parafii. Wszystkim obchodzącym w&nbsp;tym tygodniu imieniny,
+        rocznice i&nbsp;jubileusze składamy serdeczne życzenia. Naszym
+        Parafianom i&nbsp;Gościom życzymy błogosławionej niedzieli.</p>
+        <p>
+            <span style="float: left;">Sandomierz, 29.&nbsp;listopada 2026&nbsp;r.</span>
+            <span style="float: right; text-align: right;">ks.&nbsp;proboszcz Rafał Kobiałka</span>
+        </p>
+    </div>
+</div>
+<br>
+
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>

@@ -1,15 +1,16 @@
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>
-            30.11 – 6.12.2026&nbsp;r.
+            7.12 – 13.12.2026&nbsp;r.
         </h3>
     </div>
     <div class="col">
 <table class="aktualnosci_table" cellpadding="5" cellspacing="0">
     <tbody>
         <tr class="aktualnosci_day">
-            <td><b>PONIEDZIAŁEK, 30&nbsp;listopada</b></td>
-            <td><b>Uroczystość św.&nbsp;Andrzeja Apostoła</b></td>
+            <td><b>PONIEDZIAŁEK, 7&nbsp;grudnia</b></td>
+            <td><b>Wspomnienie św.&nbsp;Ambrożego, biskupa
+            i&nbsp;doktora Kościoła</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
@@ -21,164 +22,158 @@
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Andrzeja, Bogusława, Anielę Spadło<br>
-2. + Gustawa Kaniosa<br>
+1. + Kazimierza Woźniaka (1&nbsp;rocz. śm.)<br>
+2. + Annę Gach<br>
+3. + Sławomira Litwińskiego
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>WTOREK, 8&nbsp;grudnia</b></td>
+            <td><b>Uroczystość Niepokalanego Poczęcia NMP</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Za&nbsp;zmarłych z&nbsp;rodzin Kijanków i&nbsp;Radzimowskich<br>
+2. + Andrzeja Wojnę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. O&nbsp;wyzwolenie z&nbsp;lęku dla osób pogrążonych w&nbsp;nałogach
+    i&nbsp;ich bliskich<br>
+2. + Marzannę i&nbsp;Kazimierza Kołodziejów<br>
 3. + Jana Kucharczaka
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>WTOREK, 1&nbsp;grudnia</b></td>
-            <td><b>Wtorek 1&nbsp;tygodnia adwentu</b></td>
+            <td><b>ŚRODA, 9&nbsp;grudnia</b></td>
+            <td><b>Środa 2&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. + Mariannę Ciźla<br>
-2. + Roberta Kaletę
++ Mariannę Ciźla
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Marka Grębowca<br>
-2. + Genowefę Zimnicką<br>
-3. + Stanisławę Banasiewicz
+1. + Irenę, Piotra, Stanisława Studnickich i&nbsp;zmarłych
+    z&nbsp;rodziny<br>
+2. + Krystyna Przyłuckiego<br>
+3. + Aleksandrę Kowalską
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>ŚRODA, 2&nbsp;grudnia</b></td>
-            <td><b>Środa 1&nbsp;tygodnia adwentu</b></td>
+            <td><b>CZWARTEK, 10&nbsp;grudnia</b></td>
+            <td><b>Czwartek 2&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
-            <td>
-Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
-    łaski i&nbsp;opiekę NMP dla Sylwii, i&nbsp;Bogusława
-    w&nbsp;rocznicę ślubu
-            </td>
-        </tr>
-        <tr style="border-bottom: 2px solid black;">
-            <td class="center">18.00</td>
             <td>
 1. + Małgorzatę Juda<br>
-2. + Helenę Gajewską<br>
-3. + Marię Stępień
-            </td>
-        </tr>
-
-
-        <tr class="aktualnosci_day">
-            <td><b>CZWARTEK, 3&nbsp;grudnia</b></td>
-            <td><b>Wspomnienie św.&nbsp;Franciszka Ksawerego,
-            prezbitera</b></td>
-        </tr>
-        <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.20</td>
-            <td>
-1. O&nbsp;nowe powołania i&nbsp;świętość kapłanów<br>
-2. + Jakuba Paciurę<br>
-3. W&nbsp;intencji Parafian
+2. + Henrykę Grzywacz, zmarłych z&nbsp;rodzin Wydra i&nbsp;Mateja
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Marka Ziębę (1&nbsp;rocz. śm.)<br>
-2. + Roberta Burka (1&nbsp;rocz. śm.)
+1. + Józefa Stanka<br>
+2. + Zofię (3&nbsp;rocz. śm.) i&nbsp;Józefa Dzieciuch<br>
+3. + Stanisława, Piotra, Jakuba, Rozalię Pawłowskich
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>PIĄTEK, 4&nbsp;grudnia</b></td>
-            <td><b>Piątek 1&nbsp;tygodnia adwentu, I&nbsp;piątek
-            miesiąca</b></td>
+            <td><b>PIĄTEK, 11&nbsp;grudnia</b></td>
+            <td><b>Piątek 2&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. O&nbsp;łaskę dobrej śmierci<br>
+1. + Dusze w&nbsp;czyśćcu cierpiące<br>
 2. + Józefa Stanka
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. Dziękczynna z&nbsp;prośbą o&nbsp;Boże błogosławieństwo, potrzebne
-    łaski i&nbsp;opiekę NMP dla ks.&nbsp;Krystiana z&nbsp;okazji
-    imienin<br>
-2. + Barbarę Marzec<br>
-3. + Bronisławę Sójka
+1. + Annę Gach<br>
+2. + Romualda Furmana<br>
+3. + Halinę, Daniela Kozłowskich
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>SOBOTA, 5&nbsp;grudnia</b></td>
-            <td><b>Sobota 1&nbsp;tygodnia adwentu, I&nbsp;sobota
-            miesiąca</b></td>
+            <td><b>SOBOTA, 12&nbsp;grudnia</b></td>
+            <td><b>Sobota 2&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
-    dzieci i&nbsp;chrześniaków<br>
+1. + Annę Gach<br>
 2. + Małgorzatę Juda
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. Wynagradzająca za&nbsp;grzechy przeciw Niepokalanemu Sercu NMP<br>
+1. + Wiktorię, Adama, Włodzimierza Cyna<br>
 2. + Józefa Stanka<br>
-3. + Jana Kucharczaka
+3. + Jana Kucharczaka<br>
+4. + Aleksandra Kurasia
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>NIEDZIELA, 6&nbsp;grudnia</b></td>
+            <td><b>NIEDZIELA, 13&nbsp;grudnia</b></td>
             <td><b>
-                <span style="color: red">II&nbsp;Niedziela Adwentu,
+                <span style="color: red">III&nbsp;Niedziela Adwentu,
                 Rok&nbsp;B</span>
             </b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">7.30</td>
             <td>
-+ Mariannę i&nbsp;Tadeusza Łukawskich, zmarłych z&nbsp;rodziny
-    Łukawskich
++ Marię, Władysława, Czesława Barańskich, Władysławę i&nbsp;Andrzeja
+    Krawczyków
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">9.30</td>
             <td>
-+ Mariannę Pliżgę
++ Jana Rogowskiego (23&nbsp;rocz. śm.)
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">11.15</td>
             <td>
-O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
-    Koła Żywego Różańca (zelator Grażyna Andura)
++ Barbarę, Mieczysława Bryłów, Andrzeja Jakubowskiego
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">12.30</td>
             <td>
-+ Mariannę Czajkę, zmarłych z&nbsp;rodzin Czajków i&nbsp;Gachów
++ Reginę (rocz.) Józefa Buczków, Łucję, Wojciecha, Dionizego Książków,
+    Zofię Mariana Wróblewskich
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
-    Karola w&nbsp;18&nbsp;urodziny<br>
-2. + Aleksandrę Kowalską
+1. W&nbsp;intencji Parafian<br>
+2. + Janinę, Antoniego Zywer
             </td>
         </tr>
     </tbody>
