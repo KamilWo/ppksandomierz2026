@@ -88,7 +88,8 @@
             <td>
 1. + Józefa Stanka<br>
 2. + Zofię (3&nbsp;rocz. śm.) i&nbsp;Józefa Dzieciuch<br>
-3. + Stanisława, Piotra, Jakuba, Rozalię Pawłowskich
+3. + Stanisława, Piotra, Jakuba, Rozalię Pawłowskich<br>
+4. + Teodora Kwiecień
             </td>
         </tr>
 
