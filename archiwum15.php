@@ -19,7 +19,286 @@ include 'head.php';
                     <!-- treść główna -->
                     <div class="col">
                         <h2 class="first-content-header">Archiwum wiadomości 2026 rok</h2>
-                        <h2>Okres 1.&nbsp;stycznia - 6.&nbsp;grudnia 2026&nbsp;r.</h2>
+                        <h2>Okres 1.&nbsp;stycznia - 13.&nbsp;grudnia 2026&nbsp;r.</h2>
+<div class="card">
+    <div class="card-header">
+        <h3>INTENCJE MSZY ŚWIĘTYCH<br>
+            7.12 – 13.12.2026&nbsp;r.
+        </h3>
+    </div>
+    <div class="col">
+<table class="aktualnosci_table" cellpadding="5" cellspacing="0">
+    <tbody>
+        <tr class="aktualnosci_day">
+            <td><b>PONIEDZIAŁEK, 7&nbsp;grudnia</b></td>
+            <td><b>Wspomnienie św.&nbsp;Ambrożego, biskupa
+            i&nbsp;doktora Kościoła</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Józefa Stanka<br>
+2. + Małgorzatę Juda
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Kazimierza Woźniaka (1&nbsp;rocz. śm.)<br>
+2. + Annę Gach<br>
+3. + Sławomira Litwińskiego
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>WTOREK, 8&nbsp;grudnia</b></td>
+            <td><b>Uroczystość Niepokalanego Poczęcia NMP</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Za&nbsp;zmarłych z&nbsp;rodzin Kijanków i&nbsp;Radzimowskich<br>
+2. + Andrzeja Wojnę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. O&nbsp;wyzwolenie z&nbsp;lęku dla osób pogrążonych w&nbsp;nałogach
+    i&nbsp;ich bliskich<br>
+2. + Marzannę i&nbsp;Kazimierza Kołodziejów<br>
+3. + Jana Kucharczaka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>ŚRODA, 9&nbsp;grudnia</b></td>
+            <td><b>Środa 2&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
++ Mariannę Ciźla
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Irenę, Piotra, Stanisława Studnickich i&nbsp;zmarłych
+    z&nbsp;rodziny<br>
+2. + Krystyna Przyłuckiego<br>
+3. + Aleksandrę Kowalską
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>CZWARTEK, 10&nbsp;grudnia</b></td>
+            <td><b>Czwartek 2&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Henrykę Grzywacz, zmarłych z&nbsp;rodzin Wydra i&nbsp;Mateja
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Józefa Stanka<br>
+2. + Zofię (3&nbsp;rocz. śm.) i&nbsp;Józefa Dzieciuch<br>
+3. + Stanisława, Piotra, Jakuba, Rozalię Pawłowskich<br>
+4. + Teodora Kwiecień
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>PIĄTEK, 11&nbsp;grudnia</b></td>
+            <td><b>Piątek 2&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Dusze w&nbsp;czyśćcu cierpiące<br>
+2. + Józefa Stanka
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Annę Gach<br>
+2. + Romualda Furmana<br>
+3. + Halinę, Daniela Kozłowskich
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>SOBOTA, 12&nbsp;grudnia</b></td>
+            <td><b>Sobota 2&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Annę Gach<br>
+2. + Małgorzatę Juda
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Wiktorię, Adama, Włodzimierza Cyna<br>
+2. + Józefa Stanka<br>
+3. + Jana Kucharczaka<br>
+4. + Aleksandra Kurasia
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>NIEDZIELA, 13&nbsp;grudnia</b></td>
+            <td><b>
+                <span style="color: red">III&nbsp;Niedziela Adwentu,
+                Rok&nbsp;B</span>
+            </b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">7.30</td>
+            <td>
++ Marię, Władysława, Czesława Barańskich, Władysławę i&nbsp;Andrzeja
+    Krawczyków
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">9.30</td>
+            <td>
++ Jana Rogowskiego (23&nbsp;rocz. śm.)
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">11.15</td>
+            <td>
++ Barbarę, Mieczysława Bryłów, Andrzeja Jakubowskiego
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">12.30</td>
+            <td>
++ Reginę (rocz.) Józefa Buczków, Łucję, Wojciecha, Dionizego Książków,
+    Zofię Mariana Wróblewskich
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. W&nbsp;intencji Parafian<br>
+2. + Janinę, Antoniego Zywer
+            </td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+</div>
+<br>
+
+<div class="card">
+    <div class="card-header">
+        <h3>6.&nbsp;grudnia 2026&nbsp;r.</h3>
+        <h3>II&nbsp;niedziela Adwentu, Rok B</h3>
+    </div>
+    <div class="col">
+        <p>1. Dziś gościmy wolontariuszy z&nbsp;domu dziecka w&nbsp;Tarnopolu
+        na&nbsp;Ukrainie, który prowadzą zbiórkę na&nbsp;rzecz dzieci
+        osieroconych przez wojnę.</p>
+        <p>2. W&nbsp;adwencie w&nbsp;dni powszednie o&nbsp;godzinie 6.00
+        śpiewamy Godzinki ku&nbsp;czci Niepokalanego Poczęcia NMP,
+        a&nbsp;roratnią Mszę Świętą rozpoczynamy o&nbsp;godz.&nbsp;6.20.
+        Serdecznie zapraszamy na&nbsp;tę&nbsp;szczególną Mszę Świętą,
+        ku&nbsp;czci NMP. Bardzo zachęcamy, aby wszyscy przychodzący zabierali
+        ze&nbsp;sobą lampiony.</p>
+        <p>3. Odwiedziny i&nbsp;spowiedź przedświąteczną chorych planujemy
+        na&nbsp;21&nbsp;grudnia. Prosimy, aby do&nbsp;20&nbsp;grudnia zapisać
+        chorych w&nbsp;zakrystii lub kancelarii.</p>
+        <p>4. Kandydatów do&nbsp;bierzmowania z&nbsp;klasy 6&nbsp;zapraszamy
+        na&nbsp;spotkanie w&nbsp;najbliższą sobotę 12&nbsp;grudnia
+        na&nbsp;godzinę 10.00.</p>
+        <p>5. Także w&nbsp;przyszłą sobotę o&nbsp;godzinie 10.00 zapraszamy
+        na&nbsp;spotkanie rodziców i&nbsp;dzieci pierwszokomunijnych. Dzieci
+        będą miały swoje spotkanie w&nbsp;kościele, a&nbsp;rodzice
+        w&nbsp;budynku Jadłodajni.</p>
+        <p>6. W&nbsp;przyszłą niedzielę na&nbsp;Mszy Św. o&nbsp;godzinie 12.30
+        dzieciom przygotowującym się do&nbsp;pierwszej komunii zostaną
+        poświęcone medaliki.</p>
+        <p>7. W&nbsp;zakrystii można nabyć wigilijne świece Caritas oraz
+        odebrać poświęcone opłatki.</p>
+        <p>8. Diecezjalny Duszpasterz Osób Żyjących w&nbsp;Związkach
+        Niesakramentalnych serdecznie zaprasza osoby żyjące w&nbsp;takich
+        związkach, a&nbsp;także osoby żyjące w&nbsp;separacji oraz osoby
+        rozwiedzione, które nie zawarły nowego związku, na&nbsp;Adwentowy
+        Dzień Skupienia. Spotkanie odbędzie się w&nbsp;sobotę, 12&nbsp;grudnia
+        2026 roku, o&nbsp;godz.&nbsp;9.30, w&nbsp;kościele pw.&nbsp;Chrystusa
+        Króla w&nbsp;Tarnobrzegu (al.&nbsp;Niepodległości 9).</p>
+        <p>9. Serdecznie zapraszamy dzieci do&nbsp;udziału w&nbsp;naszym
+        parafialnym konkursie kolęd i&nbsp;pastorałek, który odbędzie się
+        3&nbsp;stycznia! Chcemy wspólnie przedłużyć radość Bożego Narodzenia,
+        pielęgnować piękną tradycję śpiewania kolęd i&nbsp;podzielić się
+        radością z&nbsp;narodzenia Pana Jezusa. Można wystąpić: solo –
+        samodzielnie, w&nbsp;duecie lub grupie, a&nbsp;nawet całymi rodzinami!
+        Zapisy u&nbsp;ks.&nbsp;Krystiana. Zachęcamy do&nbsp;udziału
+        i&nbsp;wspólnego kolędowania! Niech nasza parafia rozbrzmiewa pięknym
+        śpiewem!</p>
+        <p>10. Serdecznie zachęcamy do&nbsp;codziennej adoracji Najświętszego
+        Sakramentu w&nbsp;czasie Adwentu, do&nbsp;dnia 19&nbsp;grudnia.
+        Zapraszamy do&nbsp;zapisów na&nbsp;konkretne godziny adoracji, tak,
+        żeby w&nbsp;tym szczególnie w&nbsp;tym czasie przygotowania
+        do&nbsp;Świąt Bożego Narodzenia, ktoś z&nbsp;nas czuwał przy
+        Chrystusie obecnym w&nbsp;Konsekrowanej Hostii. Na&nbsp;stoliku pod
+        chórem znajduje się lista na&nbsp;poszczególne dni i&nbsp;godziny
+        adoracji.</p>
+        <p>11. Od&nbsp;1&nbsp;stycznia zostanie zmieniona godzina Mszy Świętej
+        z&nbsp;11.15, na&nbsp;11.00.</p>
+        <p>12. W&nbsp;poniedziałek 7&nbsp;grudnia kancelaria parafialna będzie
+        nieczynna.</p>
+        <p>13. Z&nbsp;radością chcielibyśmy poinformować o&nbsp;pracach
+        wykonanych w&nbsp;naszym kościele i&nbsp;serdecznie podziękować
+        za&nbsp;wykonane prace.</p>
+        <p>14. Ogromne podziękowania dla pana Wacława Miszczaka i&nbsp;Leszka
+        Czajki za&nbsp;wykonanie zamykanego konfesjonału oraz pana Andrzeja
+        Anwajlera za&nbsp;wykonanie doń elektryki. Pan Wacław kierujący
+        pracami powtarzał, pracując nad tym konfesjonałem przez kilka
+        ostatnich miesięcy, że&nbsp;jak coś się robi do&nbsp;kościoła,
+        to&nbsp;trzeba to&nbsp;zrobić dobrze… no&nbsp;i&nbsp;efekt tej żmudnej
+        pracy możemy podziwiać i&nbsp;z&nbsp;niego korzystać. Mamy nadzieję,
+        że&nbsp;konfesjonał będzie służył nam i&nbsp;przyszłym pokoleniom.<br>
+        Renowację obrazów wykonała pani Manuela Kornecka – konserwator sztuki.
+        Wizje pani konserwator pomogli wcielić w&nbsp;życie również Pan Wacław
+        z&nbsp;Panem Leszkiem! Rama obrazu Matki Bożej została pokryta
+        prawdziwym złotem, które zostało zakupione z&nbsp;daru ołtarza
+        rodziców dzieci pierwszokomunijnych oraz indywidualnej ofiary jednej
+        rodziny. <em>Bóg zapłać!</em><br>
+        Została wyremontowana sala na&nbsp;1&nbsp;piętrze w&nbsp;wieży
+        kościoła. Dziękujemy panu Leszkowi, Wacławowi i&nbsp;Andrzejowi
+        za&nbsp;wykonane prace. Mamy nadzieję, że&nbsp;będzie dobrze służyła
+        jako miejsce spotkań grup parafialnych.</p>
+        <p>15. Dziękujemy za&nbsp;wszelkie duchowe i&nbsp;materialne wsparcie
+        naszej parafii. Wszystkim obchodzącym w&nbsp;tym tygodniu imieniny,
+        rocznice i&nbsp;jubileusze składamy serdeczne życzenia. Naszym
+        Parafianom i&nbsp;Gościom życzymy błogosławionej niedzieli.</p>
+        <p>16. W&nbsp;minionym tygodniu swoją ziemską pielgrzymkę zakończyła
+        nasza parafianka Teodora Kwiecień. Polećmy ją&nbsp;Bożemu
+        miłosierdziu.</p>
+        <p>
+            <span style="float: left;">Sandomierz, 6.&nbsp;grudnia 2026&nbsp;r.</span>
+            <span style="float: right; text-align: right;">ks.&nbsp;proboszcz Rafał Kobiałka</span>
+        </p>
+    </div>
+</div>
+<br>
+
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>

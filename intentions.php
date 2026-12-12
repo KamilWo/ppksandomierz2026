@@ -1,180 +1,182 @@
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>
-            7.12 – 13.12.2026&nbsp;r.
+            14.12 – 20.12.2026&nbsp;r.
         </h3>
     </div>
     <div class="col">
 <table class="aktualnosci_table" cellpadding="5" cellspacing="0">
     <tbody>
         <tr class="aktualnosci_day">
-            <td><b>PONIEDZIAŁEK, 7&nbsp;grudnia</b></td>
-            <td><b>Wspomnienie św.&nbsp;Ambrożego, biskupa
-            i&nbsp;doktora Kościoła</b></td>
+            <td><b>PONIEDZIAŁEK, 14&nbsp;grudnia</b></td>
+            <td><b>Wspomnienie św.&nbsp;Jana od&nbsp;Krzyża</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. + Józefa Stanka<br>
-2. + Małgorzatę Juda
+1. + Alicję Bieżanek<br>
+2. + Jacka Łukasiewicza
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Kazimierza Woźniaka (1&nbsp;rocz. śm.)<br>
-2. + Annę Gach<br>
-3. + Sławomira Litwińskiego
+1. + Anielę i&nbsp;Romualda Kapisów, Jadwigę i&nbsp;Ryszarda Kiec<br>
+2. + Jana Kucharczaka<br>
+3. + Małgorzatę Juda
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>WTOREK, 8&nbsp;grudnia</b></td>
-            <td><b>Uroczystość Niepokalanego Poczęcia NMP</b></td>
+            <td><b>WTOREK, 15&nbsp;grudnia</b></td>
+            <td><b>Wtorek 3&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. + Za&nbsp;zmarłych z&nbsp;rodzin Kijanków i&nbsp;Radzimowskich<br>
-2. + Andrzeja Wojnę
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
+    Barbary w&nbsp;70&nbsp;rocz. urodzin<br>
+2. + Jana Jakułę
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. O&nbsp;wyzwolenie z&nbsp;lęku dla osób pogrążonych w&nbsp;nałogach
-    i&nbsp;ich bliskich<br>
-2. + Marzannę i&nbsp;Kazimierza Kołodziejów<br>
+1. + Małgorzatę Juda<br>
+2. + Zofię i&nbsp;Eugeniusza Wałcerz, Agnieszkę Chmiel<br>
 3. + Jana Kucharczaka
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>ŚRODA, 9&nbsp;grudnia</b></td>
-            <td><b>Środa 2&nbsp;tygodnia adwentu</b></td>
+            <td><b>ŚRODA, 16&nbsp;grudnia</b></td>
+            <td><b>Środa 3&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-+ Mariannę Ciźla
+1. + Józefa Stanka<br>
+2. + Florentynę i&nbsp;Michała Sulickich
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Irenę, Piotra, Stanisława Studnickich i&nbsp;zmarłych
-    z&nbsp;rodziny<br>
-2. + Krystyna Przyłuckiego<br>
-3. + Aleksandrę Kowalską
+1. + Jana Mazura<br>
+2. + Genowefę, Stefana, Jarosława, Annę, Józefa Burków, Paulinę,
+    Mieczysława Ramus, Janinę i&nbsp;Stefana Plachów, Kazimierę
+    Pietras, Marię Potocką, Józefę i&nbsp;Romana Siudaków<br>
+3. + Bronisławę Sojka
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>CZWARTEK, 10&nbsp;grudnia</b></td>
-            <td><b>Czwartek 2&nbsp;tygodnia adwentu</b></td>
+            <td><b>CZWARTEK, 17&nbsp;grudnia</b></td>
+            <td><b>Czwartek 3&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
 1. + Małgorzatę Juda<br>
-2. + Henrykę Grzywacz, zmarłych z&nbsp;rodzin Wydra i&nbsp;Mateja
+2. + Stanisława Ćmiel, Waldemara Skibę i&nbsp;zmarłych
+    z&nbsp;rodziny<br>
+3. Janinę Szewczyk
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. + Józefa Stanka<br>
-2. + Zofię (3&nbsp;rocz. śm.) i&nbsp;Józefa Dzieciuch<br>
-3. + Stanisława, Piotra, Jakuba, Rozalię Pawłowskich<br>
-4. + Teodora Kwiecień
+1. + Bolesława i&nbsp;Piotra<br>
+2. + Mariannę Chmiel
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>PIĄTEK, 11&nbsp;grudnia</b></td>
-            <td><b>Piątek 2&nbsp;tygodnia adwentu</b></td>
+            <td><b>PIĄTEK, 18&nbsp;grudnia</b></td>
+            <td><b>Piątek 3&nbsp;tygodnia adwentu</b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">6.20</td>
             <td>
-1. + Dusze w&nbsp;czyśćcu cierpiące<br>
-2. + Józefa Stanka
+1. + Zofię i&nbsp;Mariana Miękinów<br>
+2. + Alicję Bieżanek
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Henrykę Kulczycką<br>
+3. + Roberta Kaletę
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>SOBOTA, 19&nbsp;grudnia</b></td>
+            <td><b>Sobota 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP
+    dla Szczepana<br>
+2. + Małgorzatę Olszak<br>
+3. Jakuba Paciurę
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
 1. + Annę Gach<br>
-2. + Romualda Furmana<br>
-3. + Halinę, Daniela Kozłowskich
+2. + Dariusza, Zofię Bełczowskich, Krystynę, Józefa Smolińskich,
+    Grażynę Dziurzyńską<br>
+3. W&nbsp;intencji próśb z&nbsp;wieczoru uwielbienia
             </td>
         </tr>
 
 
         <tr class="aktualnosci_day">
-            <td><b>SOBOTA, 12&nbsp;grudnia</b></td>
-            <td><b>Sobota 2&nbsp;tygodnia adwentu</b></td>
-        </tr>
-        <tr style="border-bottom: 2px solid black;">
-            <td class="center">6.20</td>
-            <td>
-1. + Annę Gach<br>
-2. + Małgorzatę Juda
-            </td>
-        </tr>
-        <tr style="border-bottom: 2px solid black;">
-            <td class="center">18.00</td>
-            <td>
-1. + Wiktorię, Adama, Włodzimierza Cyna<br>
-2. + Józefa Stanka<br>
-3. + Jana Kucharczaka<br>
-4. + Aleksandra Kurasia
-            </td>
-        </tr>
-
-
-        <tr class="aktualnosci_day">
-            <td><b>NIEDZIELA, 13&nbsp;grudnia</b></td>
+            <td><b>NIEDZIELA, 20&nbsp;grudnia</b></td>
             <td><b>
-                <span style="color: red">III&nbsp;Niedziela Adwentu,
+                <span style="color: red">IV&nbsp;Niedziela Adwentu,
                 Rok&nbsp;B</span>
             </b></td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">7.30</td>
             <td>
-+ Marię, Władysława, Czesława Barańskich, Władysławę i&nbsp;Andrzeja
-    Krawczyków
++ Wacława Niziałka (30&nbsp;rocz.), Mariannę Niziałek, Józefa Zubę
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">9.30</td>
             <td>
-+ Jana Rogowskiego (23&nbsp;rocz. śm.)
+W&nbsp;intencji Parafian
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">11.15</td>
             <td>
-+ Barbarę, Mieczysława Bryłów, Andrzeja Jakubowskiego
+W&nbsp;intencji rodzin z&nbsp;Domowego Kościoła
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">12.30</td>
             <td>
-+ Reginę (rocz.) Józefa Buczków, Łucję, Wojciecha, Dionizego Książków,
-    Zofię Mariana Wróblewskich
++ Andrzeja Kowalczyka, zmarłych z&nbsp;rodziny Szymanków
+    i&nbsp;Kowalczyków
             </td>
         </tr>
         <tr style="border-bottom: 2px solid black;">
             <td class="center">18.00</td>
             <td>
-1. W&nbsp;intencji Parafian<br>
-2. + Janinę, Antoniego Zywer
+1. + Andrzeja Wziątka<br>
+2. + Mariannę Ciźla
             </td>
         </tr>
     </tbody>
