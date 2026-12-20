@@ -19,7 +19,266 @@ include 'head.php';
                     <!-- treść główna -->
                     <div class="col">
                         <h2 class="first-content-header">Archiwum wiadomości 2026 rok</h2>
-                        <h2>Okres 1.&nbsp;stycznia - 13.&nbsp;grudnia 2026&nbsp;r.</h2>
+                        <h2>Okres 1.&nbsp;stycznia - 20.&nbsp;grudnia 2026&nbsp;r.</h2>
+<div class="card">
+    <div class="card-header">
+        <h3>INTENCJE MSZY ŚWIĘTYCH<br>
+            14.12 – 20.12.2026&nbsp;r.
+        </h3>
+    </div>
+    <div class="col">
+<table class="aktualnosci_table" cellpadding="5" cellspacing="0">
+    <tbody>
+        <tr class="aktualnosci_day">
+            <td><b>PONIEDZIAŁEK, 14&nbsp;grudnia</b></td>
+            <td><b>Wspomnienie św.&nbsp;Jana od&nbsp;Krzyża</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Alicję Bieżanek<br>
+2. + Jacka Łukasiewicza
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Anielę i&nbsp;Romualda Kapisów, Jadwigę i&nbsp;Ryszarda Kiec<br>
+2. + Jana Kucharczaka<br>
+3. + Małgorzatę Juda
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>WTOREK, 15&nbsp;grudnia</b></td>
+            <td><b>Wtorek 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP dla
+    Barbary w&nbsp;70&nbsp;rocz. urodzin<br>
+2. + Jana Jakułę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Zofię i&nbsp;Eugeniusza Wałcerz, Agnieszkę Chmiel<br>
+3. + Jana Kucharczaka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>ŚRODA, 16&nbsp;grudnia</b></td>
+            <td><b>Środa 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Józefa Stanka<br>
+2. + Florentynę i&nbsp;Michała Sulickich
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Jana Mazura<br>
+2. + Genowefę, Stefana, Jarosława, Annę, Józefa Burków, Paulinę,
+    Mieczysława Ramus, Janinę i&nbsp;Stefana Plachów, Kazimierę
+    Pietras, Marię Potocką, Józefę i&nbsp;Romana Siudaków<br>
+3. + Bronisławę Sojka
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>CZWARTEK, 17&nbsp;grudnia</b></td>
+            <td><b>Czwartek 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Stanisława Ćmiel, Waldemara Skibę i&nbsp;zmarłych
+    z&nbsp;rodziny<br>
+3. Janinę Szewczyk
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Bolesława i&nbsp;Piotra<br>
+2. + Mariannę Chmiel
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>PIĄTEK, 18&nbsp;grudnia</b></td>
+            <td><b>Piątek 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. + Zofię i&nbsp;Mariana Miękinów<br>
+2. + Alicję Bieżanek
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Małgorzatę Juda<br>
+2. + Henrykę Kulczycką<br>
+3. + Roberta Kaletę
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>SOBOTA, 19&nbsp;grudnia</b></td>
+            <td><b>Sobota 3&nbsp;tygodnia adwentu</b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">6.20</td>
+            <td>
+1. O&nbsp;Boże błogosławieństwo, potrzebne łaski i&nbsp;opiekę NMP
+    dla Szczepana<br>
+2. + Małgorzatę Olszak<br>
+3. Jakuba Paciurę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Annę Gach<br>
+2. + Dariusza, Zofię Bełczowskich, Krystynę, Józefa Smolińskich,
+    Grażynę Dziurzyńską<br>
+3. W&nbsp;intencji próśb z&nbsp;wieczoru uwielbienia
+            </td>
+        </tr>
+
+
+        <tr class="aktualnosci_day">
+            <td><b>NIEDZIELA, 20&nbsp;grudnia</b></td>
+            <td><b>
+                <span style="color: red">IV&nbsp;Niedziela Adwentu,
+                Rok&nbsp;B</span>
+            </b></td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">7.30</td>
+            <td>
++ Wacława Niziałka (30&nbsp;rocz.), Mariannę Niziałek, Józefa Zubę
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">9.30</td>
+            <td>
+W&nbsp;intencji Parafian
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">11.15</td>
+            <td>
+W&nbsp;intencji rodzin z&nbsp;Domowego Kościoła
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">12.30</td>
+            <td>
++ Andrzeja Kowalczyka, zmarłych z&nbsp;rodziny Szymanków
+    i&nbsp;Kowalczyków
+            </td>
+        </tr>
+        <tr style="border-bottom: 2px solid black;">
+            <td class="center">18.00</td>
+            <td>
+1. + Andrzeja Wziątka<br>
+2. + Mariannę Ciźla
+            </td>
+        </tr>
+    </tbody>
+</table>
+    </div>
+</div>
+<br>
+
+<div class="card">
+    <div class="card-header">
+        <h3>13.&nbsp;grudnia 2026&nbsp;r.</h3>
+        <h3>III&nbsp;niedziela Adwentu, Rok B</h3>
+    </div>
+    <div class="col">
+        <p>1. Przed nami ostatni pełny tydzień adwentu.
+        Od&nbsp;17&nbsp;grudnia liturgia wprowadza nas w&nbsp;bezpośrednie
+        przygotowanie do&nbsp;Świąt Bożego Narodzenia.</p>
+        <p>2. W&nbsp;<strong>czwartek 17&nbsp;grudnia</strong> zapraszamy
+        na&nbsp;spotkanie kandydatów do&nbsp;bierzmowania z&nbsp;klasy VII.
+        Rozpoczęcie o&nbsp;godz.&nbsp;16.30 w&nbsp;salce na&nbsp;plebanii.</p>
+        <p>3. Spowiedź adwentowa w&nbsp;naszym kościele w&nbsp;<strong>sobotę
+        19&nbsp;grudnia</strong>, w&nbsp;godz.&nbsp;10.00-11.30
+        i&nbsp;16.00-18.00. Bardzo zachęcamy, żeby skorzystać
+        z&nbsp;sakramentu pojednania przed niedzielą, tak, żeby niedzielną
+        Eucharystię przeżywać w&nbsp;skupieniu, a&nbsp;nie w&nbsp;długiej
+        kolejce do&nbsp;konfesjonału. W&nbsp;gablocie wywieszona jest także
+        informacja o&nbsp;terminach spowiedzi w&nbsp;innych kościołach
+        Sandomierza.</p>
+        <p>4. Odwiedziny chorych przed świętami planujemy na przyszły
+        <strong>poniedziałek 21&nbsp;grudnia</strong>. Prosimy
+        o&nbsp;zapisywanie chorych w&nbsp;zakrystii. Nie trzeba zapisywać tych
+        chorych, do&nbsp;których jeździmy w&nbsp;pierwsze piątki miesiąca.</p>
+        <p>5. W&nbsp;najbliższy wtorek, jak w&nbsp;każdy trzeci wtorek
+        miesiąca w&nbsp;tym roku, zapraszamy na&nbsp;kolejne spotkanie
+        Akademii Biblijnej w&nbsp;Sandomierzu; poprowadzi je&nbsp;wykładowca
+        Pisma świętego w&nbsp;naszym seminarium, ks.&nbsp;Paweł Lasek. Tematem
+        tego spotkania będzie <strong>Drugi List św.&nbsp;Piotra Apostoła
+        i&nbsp;List św.&nbsp;Judy</strong>. Spotkanie odbędzie się
+        we&nbsp;<strong>wtorek, 15&nbsp;grudnia</strong>,
+        o&nbsp;godz.&nbsp;18.45, w&nbsp;auli Wyższego Seminarium Duchownego.
+        W&nbsp;spotkaniach będzie można uczestniczyć także internetowo, będą
+        ono transmitowane przez Facebooka, na&nbsp;profilu
+        <a href="https://www.facebook.com/wsdsandomierz/"
+        title="Wyższe Seminarium Duchowne w Sandomierzu">WSD Sandomierz</a>.
+        Serdecznie zapraszamy!</strong>
+        <p>6. W&nbsp;sobotę – <strong>19&nbsp;grudnia</strong> – zapraszamy
+        na&nbsp;kolejny Wieczór Uwielbienia. Początek
+        o&nbsp;godz.&nbsp;18.00.</p>
+        <p>7. W&nbsp;przyszłą niedzielę na&nbsp;Mszę Świętą
+        o&nbsp;godz.&nbsp;12.30 przybędą harcerze z&nbsp;Betlejemskim Światłem
+        Pokoju. Po&nbsp;Mszy Świętej będzie można zabrać światełko
+        do&nbsp;domu. Jeżeli ktoś chce zabrać światło pokoju do&nbsp;domu,
+        prosimy przynieść ze&nbsp;sobą znicz.</p>
+        <p>8. Do&nbsp;ogłoszeń: Są&nbsp;jeszcze wolne miejsca
+        na&nbsp;pielgrzymki na&nbsp;Cypr i&nbsp;do&nbsp;Wilna. Szczegółowe
+        informacje u&nbsp;ks.&nbsp;Krystiana</p>
+        <p>9. W&nbsp;przyszłą niedzielę zostanie podany plan tegorocznej
+        wizyty duszpasterskiej, czyli kolędy. Prosimy o&nbsp;informację
+        od&nbsp;osób, które w&nbsp;ostatnim czasie wprowadziły się
+        na&nbsp;teren naszej parafii lub zmieniły miejsce zamieszkania.
+        Wszelkie zmiany adresu, a&nbsp;także sytuacje, w&nbsp;których ktoś nie
+        może przyjąć kapłana w&nbsp;wyznaczonym terminie, prosimy zgłaszać
+        do&nbsp;ks.&nbsp;Krystiana pod numerem telefonu:
+        <a href="tel:+48 662 500 621">+48 662 500 621</a>.</p>
+        <p>10. W&nbsp;zakrystii można odebrać opłatki i&nbsp;świece Caritas.</p>
+        <p>11. W&nbsp;ostatnim czasie swoją ziemską pielgrzymkę zakończyli
+        nasi parafianie: Halina Lipiec, Marianna Gajewska, Zdzisław Maciejczyk
+        i&nbsp;Jarzy Harkot. Polećmy ich Bożemu miłosierdziu.</p>
+        <p>12. Dziękujemy za&nbsp;wszelkie duchowe i&nbsp;materialne wsparcie
+        naszej parafii. Wszystkim obchodzącym imieniny, rocznice
+        i&nbsp;jubileusze składamy serdeczne życzenia. Naszym parafianom
+        i&nbsp;gościom życzymy błogosławionej niedzieli.</p>
+        <p>
+            <span style="float: left;">Sandomierz, 13.&nbsp;grudnia 2026&nbsp;r.</span>
+            <span style="float: right; text-align: right;">ks.&nbsp;proboszcz Rafał Kobiałka</span>
+        </p>
+    </div>
+</div>
+<br>
+
 <div class="card">
     <div class="card-header">
         <h3>INTENCJE MSZY ŚWIĘTYCH<br>

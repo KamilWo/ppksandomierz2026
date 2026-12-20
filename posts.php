@@ -1,69 +1,74 @@
 <div class="card">
     <div class="card-header">
-        <h3>13.&nbsp;grudnia 2026&nbsp;r.</h3>
-        <h3>III&nbsp;niedziela Adwentu, Rok B</h3>
+        <h3>20.&nbsp;grudnia 2026&nbsp;r.</h3>
+        <h3>IV&nbsp;niedziela Adwentu, Rok B</h3>
     </div>
     <div class="col">
-        <p>1. Przed nami ostatni pełny tydzień adwentu.
-        Od&nbsp;17&nbsp;grudnia liturgia wprowadza nas w&nbsp;bezpośrednie
-        przygotowanie do&nbsp;Świąt Bożego Narodzenia.</p>
-        <p>2. W&nbsp;<strong>czwartek 17&nbsp;grudnia</strong> zapraszamy
-        na&nbsp;spotkanie kandydatów do&nbsp;bierzmowania z&nbsp;klasy VII.
-        Rozpoczęcie o&nbsp;godz.&nbsp;16.30 w&nbsp;salce na&nbsp;plebanii.</p>
-        <p>3. Spowiedź adwentowa w&nbsp;naszym kościele w&nbsp;<strong>sobotę
-        19&nbsp;grudnia</strong>, w&nbsp;godz.&nbsp;10.00-11.30
-        i&nbsp;16.00-18.00. Bardzo zachęcamy, żeby skorzystać
-        z&nbsp;sakramentu pojednania przed niedzielą, tak, żeby niedzielną
-        Eucharystię przeżywać w&nbsp;skupieniu, a&nbsp;nie w&nbsp;długiej
-        kolejce do&nbsp;konfesjonału. W&nbsp;gablocie wywieszona jest także
-        informacja o&nbsp;terminach spowiedzi w&nbsp;innych kościołach
-        Sandomierza.</p>
-        <p>4. Odwiedziny chorych przed świętami planujemy na przyszły
-        <strong>poniedziałek 21&nbsp;grudnia</strong>. Prosimy
-        o&nbsp;zapisywanie chorych w&nbsp;zakrystii. Nie trzeba zapisywać tych
-        chorych, do&nbsp;których jeździmy w&nbsp;pierwsze piątki miesiąca.</p>
-        <p>5. W&nbsp;najbliższy wtorek, jak w&nbsp;każdy trzeci wtorek
-        miesiąca w&nbsp;tym roku, zapraszamy na&nbsp;kolejne spotkanie
-        Akademii Biblijnej w&nbsp;Sandomierzu; poprowadzi je&nbsp;wykładowca
-        Pisma świętego w&nbsp;naszym seminarium, ks.&nbsp;Paweł Lasek. Tematem
-        tego spotkania będzie <strong>Drugi List św.&nbsp;Piotra Apostoła
-        i&nbsp;List św.&nbsp;Judy</strong>. Spotkanie odbędzie się
-        we&nbsp;<strong>wtorek, 15&nbsp;grudnia</strong>,
-        o&nbsp;godz.&nbsp;18.45, w&nbsp;auli Wyższego Seminarium Duchownego.
-        W&nbsp;spotkaniach będzie można uczestniczyć także internetowo, będą
-        ono transmitowane przez Facebooka, na&nbsp;profilu
-        <a href="https://www.facebook.com/wsdsandomierz/"
-        title="Wyższe Seminarium Duchowne w Sandomierzu">WSD Sandomierz</a>.
-        Serdecznie zapraszamy!</strong>
-        <p>6. W&nbsp;sobotę – <strong>19&nbsp;grudnia</strong> – zapraszamy
-        na&nbsp;kolejny Wieczór Uwielbienia. Początek
-        o&nbsp;godz.&nbsp;18.00.</p>
-        <p>7. W&nbsp;przyszłą niedzielę na&nbsp;Mszę Świętą
-        o&nbsp;godz.&nbsp;12.30 przybędą harcerze z&nbsp;Betlejemskim Światłem
-        Pokoju. Po&nbsp;Mszy Świętej będzie można zabrać światełko
-        do&nbsp;domu. Jeżeli ktoś chce zabrać światło pokoju do&nbsp;domu,
-        prosimy przynieść ze&nbsp;sobą znicz.</p>
-        <p>8. Do&nbsp;ogłoszeń: Są&nbsp;jeszcze wolne miejsca
-        na&nbsp;pielgrzymki na&nbsp;Cypr i&nbsp;do&nbsp;Wilna. Szczegółowe
-        informacje u&nbsp;ks.&nbsp;Krystiana</p>
-        <p>9. W&nbsp;przyszłą niedzielę zostanie podany plan tegorocznej
-        wizyty duszpasterskiej, czyli kolędy. Prosimy o&nbsp;informację
-        od&nbsp;osób, które w&nbsp;ostatnim czasie wprowadziły się
-        na&nbsp;teren naszej parafii lub zmieniły miejsce zamieszkania.
-        Wszelkie zmiany adresu, a&nbsp;także sytuacje, w&nbsp;których ktoś nie
-        może przyjąć kapłana w&nbsp;wyznaczonym terminie, prosimy zgłaszać
+        <p>1. Dobiega końca nasze adwentowe oczekiwanie. W&nbsp;czwartek
+        Wigilia, a&nbsp;w&nbsp;czwartek Uroczystość Bożego Narodzenia.</p>
+        <p>2. W&nbsp;poniedziałek <strong>21&nbsp;grudnia</strong> odwiedzimy
+        chorych zarówno tych zapisanych w&nbsp;zakrystii, jak i&nbsp;tych,
+        których odwiedzamy w&nbsp;pierwsze piątki miesiąca. Początek
+        o&nbsp;godz.&nbsp;8.00.</p>
+        <p>3. W&nbsp;Wigilię Bożego Narodzenia Msza Święta tylko rano,
+        o&nbsp;godz.&nbsp;6.20.</p>
+        <p>4. W&nbsp;Boże Narodzenie Pasterka o&nbsp;północy. Przed Pasterką,
+        na&nbsp;godzinę 23.30 zapraszamy na&nbsp;czuwanie kolędowe, wspólny
+        śpiew kolęd. Msze Święte tego dnia w&nbsp;porządku niedzielnym.</p>
+        <p>5. W&nbsp;sobotę, w&nbsp;święto św.&nbsp;Szczepana, Msze Święte
+        w&nbsp;porządku niedzielnym. <strong>Nie będzie Mszy
+        o&nbsp;godz.&nbsp;18.00.</strong></p>
+        <p>6. W&nbsp;przyszłą niedzielę na&nbsp;Mszy Świętej
+        o&nbsp;godz.&nbsp;12.30 odbędzie się obrzęd odnowienia przysięgi
+        małżeńskiej z&nbsp;racji Święta Świętej Rodziny. Zapraszamy
+        do&nbsp;wspólnej modlitwy. Małżeństwa, którą chcą odnowić przysięgę
+        prosimy o&nbsp;kontakt z&nbsp;ks.&nbsp;Krystianem</p>
+        <p>7. Serdecznie zapraszamy dzieci do&nbsp;udziału w naszym
+        parafialnym konkursie kolęd i&nbsp;pastorałek! Chcemy wspólnie
+        przedłużyć radość Bożego Narodzenia, pielęgnować piękną tradycję
+        śpiewania kolęd i&nbsp;podzielić się radością z&nbsp;narodzenia Pana
+        Jezusa. Można wystąpić: solo – samodzielnie, w&nbsp;duecie lub grupie,
+        a&nbsp;nawet całymi rodzinami! Zapisy do&nbsp;niedzieli
+        27&nbsp;grudnia u&nbsp;ks.&nbsp;Krystiana.</p>
+        <p>8. Na&nbsp;tablicy ogłoszeń został wywieszony plan wizyty
+        duszpasterskiej. Prosimy osoby, które w&nbsp;ostatnim czasie
+        wprowadziły się na&nbsp;teren naszej parafii lub zmieniły miejsce
+        zamieszkania, o&nbsp;poinformowanie o&nbsp;tym parafii. Wszelkie
+        zmiany adresu, a&nbsp;także sytuacje, w&nbsp;których ktoś nie może
+        przyjąć kapłana w&nbsp;wyznaczonym terminie, prosimy zgłaszać
         do&nbsp;ks.&nbsp;Krystiana pod numerem telefonu:
-        <a href="tel:+48 662 500 621">+48 662 500 621</a>.</p>
-        <p>10. W&nbsp;zakrystii można odebrać opłatki i&nbsp;świece Caritas.</p>
-        <p>11. W&nbsp;ostatnim czasie swoją ziemską pielgrzymkę zakończyli
-        nasi parafianie: Halina Lipiec, Marianna Gajewska, Zdzisław Maciejczyk
-        i&nbsp;Jarzy Harkot. Polećmy ich Bożemu miłosierdziu.</p>
+        <a href="tel:+48662500621">+48 662 500 621</a>.</p>
+        <p>9. Wizytę duszpasterską rozpoczniemy w&nbsp;poniedziałek
+        28&nbsp;grudnia.</p>
+        <p><strong>Poniedziałek – 28&nbsp;grudnia od&nbsp;godz.&nbsp;9.00:</strong></p>
+        <p>1&nbsp;Ksiądz: Chwałki od&nbsp;nr&nbsp;126 i&nbsp;ul.&nbsp;Chwałecka</p>
+        <p>2&nbsp;Ksiądz: Chwałki (od&nbsp;ul.&nbsp;Kwiatkowskiego),
+        ul.&nbsp;Brzozowa i&nbsp;rozwidlenia od&nbsp;ul.&nbsp;Brzozowej
+        w&nbsp;kierunku ul.&nbsp;Chwałeckiej i&nbsp;ul.&nbsp;Sucharzowskiej</p>
+        <p>3&nbsp;Ksiądz: Chwałki (od&nbsp;Biedronki), ul.&nbsp;Sucharzowska,
+        ul.&nbsp;Klonowa i&nbsp;Chwałki przy ul.&nbsp;Klonowej</p>
+        <p><strong>Wtorek – 29&nbsp;grudnia od&nbsp;godz.&nbsp;9.00</strong></p>
+        <p>1&nbsp;Ksiądz: Sucharzów potem Chwałki: od&nbsp;Sucharzowa
+        w&nbsp;kierunku ul.&nbsp;Ożarowskiej, ulice boczne
+        od&nbsp;ul.&nbsp;Ożarowskiej, które dochodzą do&nbsp;ul.&nbsp;Chwałeckiej</p>
+        <p>2&nbsp;i&nbsp;3&nbsp;Ksiądz: Chwałki: domu przy ul.&nbsp;Ożarowskiej
+        i&nbsp;drogi boczne, os.&nbsp;przy sklepie „Kwasek”</p>
+        <p><strong>Środa – 30&nbsp;grudnia od godz. 9.00</strong></p>
+        <p>1&nbsp;i&nbsp;2&nbsp;Ksiądz: Milczany i&nbsp;Kobierniki
+        po&nbsp;szosie od&nbsp;Żurawicy w&nbsp;kierunku Sandomierza, następnie
+        Milczany Wieś</p>
+        <p>3&nbsp;Ksiądz: Milczany od&nbsp;końca</p>
+        <p>10. Przy wejściu do&nbsp;kościoła Marcin Fabiszak, rozprowadza
+        swoje rękodzieło. Dochód ze&nbsp;sprzedaży przeznacza
+        na&nbsp;rehabilitację żony. Zachęcamy do&nbsp;życzliwego przyjęcia.</p>
+        <p>11. W&nbsp;zakrystii można odebrać opłatki i&nbsp;świece
+        Caritas.</p>
         <p>12. Dziękujemy za&nbsp;wszelkie duchowe i&nbsp;materialne wsparcie
         naszej parafii. Wszystkim obchodzącym imieniny, rocznice
         i&nbsp;jubileusze składamy serdeczne życzenia. Naszym parafianom
         i&nbsp;gościom życzymy błogosławionej niedzieli.</p>
         <p>
-            <span style="float: left;">Sandomierz, 13.&nbsp;grudnia 2026&nbsp;r.</span>
+            <span style="float: left;">Sandomierz, 20.&nbsp;grudnia 2026&nbsp;r.</span>
             <span style="float: right; text-align: right;">ks.&nbsp;proboszcz Rafał Kobiałka</span>
         </p>
     </div>
